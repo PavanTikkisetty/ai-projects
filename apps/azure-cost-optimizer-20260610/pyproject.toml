@@ -1,0 +1,8 @@
+[project]
+name = "azure-cost-optimizer"
+version = "1.0.0"
+description = "Scan Azure subscriptions for idle resources and right-size recommendations"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
